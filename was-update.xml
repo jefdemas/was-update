@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<updates>
+    <update>
+        <name>WAS ledenadministratie (pakket)</name>
+        <description>WAS ledenadministratie en leden-app van C.V. de Wespelle</description>
+        <element>pkg_was</element>
+        <type>package</type>
+        <client>0</client>
+        <version>2.0.0</version>
+        <infourl title="WAS">https://github.com/jefdemas/was-update</infourl>
+        <downloads>
+            <downloadurl type="full" format="zip">https://raw.githubusercontent.com/jefdemas/was-update/claude/updates/pkg_was-2.0.0.zip</downloadurl>
+        </downloads>
+        <sha512>bf2e89f953550813bfd9112d110a0ed02cf1e949c38549d936dac33f1217f387c5fa744a8e4919ab2f817683b2563b163ff91fef6741efab6cd00d94da558ae2</sha512>
+        <tags><tag>stable</tag></tags>
+        <maintainer>C.V. de Wespelle</maintainer>
+        <targetplatform name="joomla" version="6.[0123456789]" />
+        <php_minimum>8.3</php_minimum>
+    </update>
+</updates>
